@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Sampah - Panduan</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    :root {
+      --primary: #2e7d32; 
+      --secondary: #81c784;
+      --accent: #4caf50;
+      --background: #f1f8e9;
+      --text: #333;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--primary);
+      color: white;
+      padding: 15px 5%;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    header .logo {
+      font-weight: bold;
+      font-size: 1.3rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      padding: 6px 12px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover, nav a.active {
+      background: var(--accent);
+    }
+
+    .hero {
+      background: linear-gradient(to right, var(--primary), var(--secondary));
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero-content h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 40px auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: var(--primary);
+    }
+
+    .panduan {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .panduan-item {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .panduan-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .panduan-item img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .panduan-item h3 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-content h1 {
+        font-size: 2rem;
+      }
+      .panduan {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🌱 Kelola Sampah</div>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="edukasi.html">Edukasi</a>
+      <a href="panduan.html" class="active">Panduan</a>
+      <a href="tips.html">Tips</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Panduan Pengelolaan Sampah</h1>
+      <p>Ikuti langkah-langkah sederhana untuk hidup sehat dan lingkungan bersih.</p>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>Panduan Lengkap</h2>
+    <div class="panduan">
+      <div class="panduan-item">
+        <img src="images/sampah1.png" alt="Langkah Pemilahan">
+        <h3>Pemilahan Sampah</h3>
+        <p>Pisahkan sampah berdasarkan kategori: organik, anorganik, dan B3 untuk memudahkan proses pengolahan.</p>
+      </div>
+      <div class="panduan-item">
+        <img src="images/sampah2.png" alt="Penyimpanan Sampah">
+        <h3>Penyimpanan Aman</h3>
+        <p>Simpan sampah di wadah tertutup untuk mencegah bau dan penyebaran penyakit.</p>
+      </div>
+      <div class="panduan-item">
+        <img src="images/sampah3.png" alt="Pengolahan Mandiri">
+        <h3>Pengolahan Mandiri</h3>
+        <p>Lakukan pengomposan dan daur ulang barang bekas agar lebih bermanfaat.</p>
+      </div>
+      <div class="panduan-item">
+        <img src="images/sampah5.png" alt="Kerja Sama Warga">
+        <h3>Kerja Sama Lingkungan</h3>
+        <p>Bergabung dengan program kebersihan lingkungan dan edukasi warga sekitar.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Kelola Sampah | Panduan Hidup Bersih</p>
+  </footer>
+</body>
+</html>
